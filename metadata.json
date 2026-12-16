@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS360 – Smart College Management System",
+  "description": "Comprehensive web-based college administration platform for student records, faculty, attendance, fee ledgers, examinations, timetables, and campus notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
